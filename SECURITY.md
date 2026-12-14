@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-arch-map` receives security fixes.
+Only the latest release of `arch-map` receives security fixes.
 
 ## Reporting a vulnerability
 
